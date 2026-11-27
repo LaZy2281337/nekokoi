@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171321">
+  <meta name="description" content="Твоя маленькая аниме-компаньонка NekoKoi">
+  <title>NekoKoi 💜</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <span class="logo">NekoKoi</span>
+      <span class="mood" id="mood">💜 Настроение: хорошее</span>
+    </header>
+
+    <section class="character">
+      <div class="sparkle">✦</div>
+      <div class="avatar" id="avatar">
+        <div class="ears">
+          <span>▲</span><span>▲</span>
+        </div>
+        <div class="hair">〰</div>
+        <div class="face">
+          <div class="eyes"><span>◕</span><span>◕</span></div>
+          <div class="blush">﹏</div>
+          <div class="mouth">ω</div>
+        </div>
+      </div>
+      <h1>Неко 💜</h1>
+      <p id="reaction">Э-э?! Ты пришёл... Я вовсе не ждала!</p>
+      <button id="touchBtn">Погладить 🐾</button>
+    </section>
+
+    <section class="affection">
+      <div class="affection-title">
+        <span>Уровень симпатии</span>
+        <span id="affectionValue">0</span>
+      </div>
+      <div class="progress">
+        <div id="progressFill"></div>
+      </div>
+    </section>
+
+    <section class="chat">
+      <h2>Поговорим? 💬</h2>
+      <div class="messages" id="messages">
+        <p class="nekko-message">Привет... Может, немного поболтаем?</p>
+      </div>
+      <div class="chat-controls">
+        <input id="messageInput" placeholder="Напиши что-нибудь..." maxlength="200">
+        <button id="sendBtn">➤</button>
+      </div>
+    </section>
+
+    <footer>Сделано с любовью 💜 NekoKoi</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
