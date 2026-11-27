@@ -1,0 +1,279 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at top, #392650 0%, transparent 55%),
+    #171321;
+  color: #f8efff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.app {
+  width: 100%;
+  max-width: 520px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 22px 18px 30px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: #e5c4ff;
+  letter-spacing: 1px;
+}
+
+.mood {
+  font-size: 12px;
+  color: #d7b8ed;
+  background: #30243e;
+  padding: 9px 12px;
+  border-radius: 20px;
+}
+
+.character {
+  position: relative;
+  text-align: center;
+  padding: 24px 12px 28px;
+  background: linear-gradient(145deg, #332440, #211a2d);
+  border: 1px solid #624b76;
+  border-radius: 28px;
+  box-shadow: 0 15px 40px #09071180;
+}
+
+.sparkle {
+  position: absolute;
+  top: 18px;
+  right: 25px;
+  color: #e9c5ff;
+  font-size: 30px;
+}
+
+.avatar {
+  position: relative;
+  width: 190px;
+  height: 210px;
+  margin: 10px auto 18px;
+}
+
+.ears {
+  position: absolute;
+  top: 0;
+  left: 18px;
+  right: 18px;
+  display: flex;
+  justify-content: space-between;
+  color: #eee2ff;
+  font-size: 68px;
+  line-height: 1;
+}
+
+.ears span:first-child {
+  transform: rotate(-18deg);
+}
+
+.ears span:last-child {
+  transform: rotate(18deg);
+}
+
+.hair {
+  position: absolute;
+  top: 34px;
+  left: 10px;
+  width: 170px;
+  height: 160px;
+  border-radius: 48% 48% 42% 42%;
+  background: linear-gradient(120deg, #d9c8ef, #8e78b9 55%, #c9b5e9);
+  color: #bca6df;
+  font-size: 55px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px #c7a6ff30;
+}
+
+.face {
+  position: absolute;
+  top: 62px;
+  left: 31px;
+  width: 128px;
+  height: 125px;
+  border-radius: 46% 46% 48% 48%;
+  background: linear-gradient(145deg, #ffe9e8, #f3cbdc);
+  box-shadow: inset 0 -7px 12px #d99dbb40;
+}
+
+.eyes {
+  display: flex;
+  justify-content: space-around;
+  padding: 37px 13px 0;
+  color: #754c9a;
+  font-size: 27px;
+}
+
+.blush {
+  color: #e99bb4;
+  font-size: 24px;
+  margin-top: -1px;
+}
+
+.mouth {
+  color: #a45b83;
+  font-size: 24px;
+  margin-top: -2px;
+}
+
+.character h1 {
+  margin: 8px 0;
+  font-size: 29px;
+  color: #f1d8ff;
+}
+
+.character p {
+  color: #e0cce9;
+  min-height: 25px;
+  line-height: 1.5;
+}
+
+button {
+  border: none;
+  border-radius: 15px;
+  padding: 13px 22px;
+  background: linear-gradient(135deg, #b987e8, #8758ba);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 5px 16px #a36bd744;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+.affection {
+  margin: 22px 0;
+  padding: 18px;
+  background: #282034;
+  border: 1px solid #514061;
+  border-radius: 20px;
+}
+
+.affection-title {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: #ead9f5;
+}
+
+.progress {
+  height: 11px;
+  border-radius: 20px;
+  background: #171321;
+  overflow: hidden;
+}
+
+#progressFill {
+  width: 0%;
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #a56bd8, #f0b5e8);
+  transition: width 0.3s;
+}
+
+.chat {
+  padding: 20px;
+  background: #282034;
+  border: 1px solid #514061;
+  border-radius: 22px;
+}
+
+.chat h2 {
+  margin: 0 0 15px;
+  color: #efd9ff;
+  font-size: 21px;
+}
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 90px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.messages p {
+  max-width: 90%;
+  padding: 11px 14px;
+  border-radius: 15px;
+  line-height: 1.4;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.nekko-message {
+  align-self: flex-start;
+  background: #443354;
+  color: #f4e7ff;
+}
+
+.user-message {
+  align-self: flex-end;
+  background: #76539a;
+  color: white;
+}
+
+.chat-controls {
+  display: flex;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.chat-controls input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #665078;
+  border-radius: 14px;
+  background: #191522;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.chat-controls input:focus {
+  border-color: #c69aee;
+}
+
+.chat-controls button {
+  padding: 10px 17px;
+}
+
+footer {
+  padding: 25px 0 5px;
+  text-align: center;
+  color: #9c87ad;
+  font-size: 13px;
+}
+
+@media (max-width: 360px) {
+  .app {
+    padding: 15px 12px;
+  }
+
+  .mood {
+    font-size: 10px;
+  }
+}
