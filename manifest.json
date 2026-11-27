@@ -1,0 +1,13 @@
+
+{
+  "name": "NekoKoi - Твоя кошечка",
+  "short_name": "NekoKoi",
+  "description": "Твоя милая аниме-компаньонка 💜",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#171321",
+  "theme_color": "#171321"
+}
